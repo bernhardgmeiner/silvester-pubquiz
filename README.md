@@ -12,4 +12,4 @@ Tasten: → oder Leertaste für weiter, ← für zurück, F für Vollbild, H fü
 
 ## Credits
 
-Konzept: Bernhard Gmeiner. Fragen, Code und Zeichnungen sind mit Claude (Anthropic) entstanden, das Startbild mit Gemini (Google). Schriften: Caprasimo und Barlow (SIL Open Font License 1.1). Bundesländer: @svg-maps/austria (CC BY 4.0). Karten: Natural Earth (Public Domain). Schachfiguren: Colin M. L. Burnett (CC BY-SA 3.0).
+Konzept: Bernhard Gmeiner. Fragen, Code und Zeichnungen sind mit Claude (Anthropic) entstanden, das Startbild und einige Bilder mit Gemini (Google). Schriften: Caprasimo und Barlow (SIL Open Font License 1.1). Alle Bildquellen stehen in `quellen.md` (Achtung, verrät Lösungen).

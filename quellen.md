@@ -7,3 +7,17 @@ Fotos von Wikimedia Commons (zugeschnitten): Falcos Grab, Haeferl, CC BY-SA 4.0 
 Mit Gemini erzeugt: Startbild, blauer Efeu, gedeckter Tisch, Kristallkugeln, Hausschuhe, Scherben, Wirtshaus, Einspänner, Stadion, Frosch, Pokal, Oktopus, Kuh, Champagnerkeller, Martinigläser, Gallium.
 
 Flaggen: flag-icons (MIT). Karten: Natural Earth, @svg-maps/austria (CC BY 4.0). Schachfiguren: Colin M. L. Burnett (CC BY-SA 3.0).
+
+## Café Remmidemmi (Kinderquiz)
+
+Wikimedia Commons:
+
+- https://commons.wikimedia.org/wiki/File:Giant_Ferris_Wheel_Vienna_from_W_on_2010-09-20.jpg
+- https://commons.wikimedia.org/wiki/File:Riesenrad_Wiener_Prater_2020-07-12_Gondel_16.jpg
+- https://commons.wikimedia.org/wiki/File:Wien_-_Donaucity,_Südwestansicht.JPG
+- https://commons.wikimedia.org/wiki/File:Blick_vom_Pfänder_auf_den_Bodensee.jpg
+- https://commons.wikimedia.org/wiki/File:Bregenz_asv2022-10_img19_Pfänderbahn_Gondel.jpg
+- https://commons.wikimedia.org/wiki/File:Bluewhale877.jpg
+- https://commons.wikimedia.org/wiki/File:180_Baby_African_bush_elephant_in_Etosha_National_Park_Photo_by_Giles_Laurent.jpg
+
+Alle anderen Bilder im Kinderquiz und das Startbild: mit Gemini erstellt.
